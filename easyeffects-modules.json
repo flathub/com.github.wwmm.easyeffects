@@ -10,12 +10,13 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/libsigc++/3.6/libsigc++-3.6.0.tar.xz",
-                    "sha256": "c3d23b37dfd6e39f2e09f091b77b1541fbfa17c4f0b6bf5c89baef7229080e17",
+                    "url": "https://github.com/libsigcplusplus/libsigcplusplus/releases/download/3.8.1/libsigc++-3.8.1.tar.xz",
+                    "sha256": "4ff41d1474e501d3baeced4c989d154338206ac16471e614376496b63fe252d1",
                     "x-checker-data": {
-                        "type": "gnome",
-                        "name": "libsigc++",
-                        "stable-only": true
+                        "type": "anitya",
+                        "project-id": 7961,
+                        "stable-only": true,
+                        "url-template": "https://github.com/libsigcplusplus/libsigcplusplus/releases/download/$version/libsigc++-$version.tar.xz"
                     }
                 }
             ],
